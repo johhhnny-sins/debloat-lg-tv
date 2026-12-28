@@ -39,6 +39,8 @@ EOF
 # Closes the apps that were already in the background at the previous check, 5 minutes ago. Never the one in front.
 background=""
 close_background() {
+  # with the screensaver on, webOS 25 still names the app under it as the one in front
+  luna luna://com.webos.service.tvpower/power/getPowerState '{}' | grep -q '"state": *"Active"' || return
   f=$(front)
   case "$f" in ''|com.webos.app.screensaver) return ;; esac
   now=$(luna $AM/running '{}' | grep -o '"id": *"[^"]*"' | cut -d'"' -f4 \
@@ -76,11 +78,12 @@ case "$1" in
     echo $$ > "$PID"; log started
     # LG loads its own policy while the TV starts
     while [ "$(cut -d. -f1 /proc/uptime)" -lt 90 ]; do sleep 5; current; done
-    n=0
+    n=0; retry=""
     while :; do
       current
+      # LG's preload manager can be late after a boot: then try every minute, not every 5
+      if [ -n "$retry" ] || [ $((n % 5)) -eq 0 ]; then set_preload false && retry="" || retry=1; fi
       if [ $((n % 5)) -eq 0 ]; then
-        set_preload false
         [ "$CLOSE" = 1 ] && close_background
       elif [ -n "$background" ]; then forget_front; fi
       n=$((n + 1)); sleep "${TICK:-60}"
