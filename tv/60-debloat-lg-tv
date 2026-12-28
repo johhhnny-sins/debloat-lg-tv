@@ -1,0 +1,95 @@
+#!/bin/sh
+# debloat-lg-tv: closes apps left in the background and keeps LG from preloading apps.
+# Homebrew Channel runs this file at boot, as root, from /var/lib/webosbrew/init.d/
+# Undo on the TV, without a PC:  sh /var/lib/webosbrew/init.d/60-debloat-lg-tv undo
+# The four lines below are written by debloat-tv.ps1. PRELOAD holds app:mode:type as LG had them, all of them enabled.
+CLOSE=0
+KEEP=""
+PRELOAD=""
+REMOVED=""
+
+LOG=${LOG:-/tmp/debloat-lg-tv.log}
+PID=${PID:-/tmp/debloat-lg-tv.pid}
+AM=luna://com.webos.applicationManager
+PM=luna://com.webos.service.preloadmanager
+
+# without </dev/null, luna-send can exit silently when there is no terminal
+luna() { luna-send -n 1 -w 5000 "$1" "$2" </dev/null 2>/dev/null; }
+log() { echo "$(cut -d. -f1 /proc/uptime) $*" >> "$LOG"; }
+front() { luna $AM/getForegroundAppInfo '{}' | sed -n 's/.*"appId": *"\([^"]*\)".*/\1/p'; }
+# "app true" or "app false" for each app in LG's preload policy
+policy() { luna $PM/getPreloadPolicy '{}' | sed 's/{"id":/\n&/g' | sed -n 's/^{"id":"\([^"]*\)".*"isEnabled": *\([a-z]*\).*/\1 \2/p'; }
+
+# set_preload true|false: only the apps that differ. Returns 1 if the TV did not take a value.
+set_preload() {
+  [ -n "$PRELOAD" ] || return 0
+  now=$(policy); [ -n "$now" ] || { log "no answer from the preload manager"; return 1; }
+  for p in $PRELOAD; do
+    IFS=: read -r id mode type <<EOF
+$p
+EOF
+    echo "$now" | grep -qxF "$id $1" && continue
+    luna $PM/setPreloadPolicy "{\"application\":{\"id\":\"$id\",\"isEnabled\":$1,\"isAllowed\":true,\"preloadMode\":\"$mode\",\"preloadType\":\"$type\"},\"permanent\":false}" >/dev/null
+    log "preload $id: $1"
+  done
+  now=$(policy)
+  for p in $PRELOAD; do echo "$now" | grep -qxF "${p%%:*} $1" || return 1; done
+}
+
+# Closes the apps that were already in the background at the previous check, 5 minutes ago. Never the one in front.
+background=""
+close_background() {
+  f=$(front)
+  case "$f" in ''|com.webos.app.screensaver) return ;; esac
+  now=$(luna $AM/running '{}' | grep -o '"id": *"[^"]*"' | cut -d'"' -f4 \
+    | grep -v -e '^com\.webos\.' -e '^com\.lge\.' -e '^com\.palm\.' -e '^org\.webosbrew\.' -e '^com\.cleanyourtv\.')
+  next=""
+  for a in $now; do
+    [ "$a" = "$f" ] && continue
+    case " $KEEP " in *" $a "*) continue ;; esac
+    case " $background " in
+      *" $a "*) luna $AM/closeByAppId "{\"id\":\"$a\"}" >/dev/null; log "closed $a" ;;
+      *) next="$next $a" ;;
+    esac
+  done
+  background=$next
+}
+
+# an app you went back to starts its 5 minutes again
+forget_front() {
+  f=$(front); rest=""
+  for a in $background; do [ "$a" = "$f" ] || rest="$rest $a"; done
+  background=$rest
+}
+
+stop_loop() {
+  p=$(cat "$PID" 2>/dev/null)
+  [ -n "$p" ] && grep -qs debloat-lg-tv "/proc/$p/cmdline" && kill "$p"
+  rm -f "$PID"
+}
+
+# undo and a newer copy both take the PID file away: then this copy ends, even if kill came too early
+current() { [ "$(cat "$PID" 2>/dev/null)" = $$ ] && [ -f "$0" ] || exit 0; }
+
+case "$1" in
+  run)
+    echo $$ > "$PID"; log started
+    # LG loads its own policy while the TV starts
+    while [ "$(cut -d. -f1 /proc/uptime)" -lt 90 ]; do sleep 5; current; done
+    n=0
+    while :; do
+      current
+      if [ $((n % 5)) -eq 0 ]; then
+        set_preload false
+        [ "$CLOSE" = 1 ] && close_background
+      elif [ -n "$background" ]; then forget_front; fi
+      n=$((n + 1)); sleep "${TICK:-60}"
+    done ;;
+  undo)
+    stop_loop
+    set_preload true || { echo "UNDO FAILED: the TV did not take the old preload values. Nothing was deleted, try again."; sh "$0"; exit 1; }
+    rm -f "$0"; echo "UNDO OK"
+    [ -z "$REMOVED" ] || echo "Reinstall from LG Content Store: $REMOVED" ;;
+  test) ;;   # test/test.sh loads the functions
+  *) stop_loop; sh "$0" run </dev/null >/dev/null 2>&1 & ;;
+esac
