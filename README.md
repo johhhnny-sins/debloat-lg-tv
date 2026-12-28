@@ -140,6 +140,8 @@ This one is for TVs with little memory: it keeps closing the apps you leave open
 
 Open an [issue](../../issues) with your TV model, webOS and firmware version, what worked and what did not. The text from **Simulate.bat** helps. Remove apps you want to keep private, and do not post passwords or SSH keys.
 
+Questions or ideas? Ask in [Discussions](../../discussions).
+
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free for noncommercial use. For commercial use, ask first in an [issue](../../issues). Independent project, not affiliated with LG, Netflix, Amazon, Google or the webosbrew project. Use at your own risk.

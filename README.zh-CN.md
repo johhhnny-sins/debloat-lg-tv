@@ -140,6 +140,8 @@ cd debloat-lg-tv
 
 请提交 [issue](../../issues)，写明电视型号、webOS 和固件版本，以及哪些功能正常、哪些不正常。附上 **Simulate.bat** 的输出会很有帮助。请删去你不想公开的应用，不要发布密码或 SSH 密钥。
 
+有问题或想法？欢迎到 [Discussions](../../discussions) 交流。
+
 ## 许可证
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。非商业用途免费。商业用途请先通过 [issue](../../issues) 询问。本项目为独立项目，与 LG、Netflix、Amazon、Google 及 webosbrew 项目均无关联。使用风险由你自行承担。

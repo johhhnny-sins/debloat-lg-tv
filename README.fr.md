@@ -140,6 +140,8 @@ Cet outil s'adresse aux téléviseurs qui ont peu de mémoire : il referme au fu
 
 Ouvrez une [issue](../../issues) en indiquant le modèle du téléviseur, les versions de webOS et du firmware, ce qui a marché et ce qui n'a pas marché. Le texte affiché par **Simulate.bat** est utile. Retirez les applications que vous préférez garder pour vous et ne publiez ni mot de passe ni clé SSH.
 
+Une question ou une idée ? Écrivez dans [Discussions](../../discussions).
+
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pour un usage non commercial. Pour un usage commercial, demandez d'abord dans une [issue](../../issues). Projet indépendant, sans lien avec LG, Netflix, Amazon, Google ou le projet webosbrew. Vous l'utilisez à vos propres risques.

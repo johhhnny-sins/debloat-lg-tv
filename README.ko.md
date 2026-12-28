@@ -140,6 +140,8 @@ cd debloat-lg-tv
 
 [issue](../../issues)를 열어 TV 모델, webOS 및 펌웨어 버전, 작동한 것과 작동하지 않은 것을 알려 주세요. **Simulate.bat**의 출력이 있으면 도움이 됩니다. 공개하고 싶지 않은 앱은 지우고, 비밀번호나 SSH 키는 올리지 마세요.
 
+질문이나 아이디어는 [Discussions](../../discussions)에 남겨 주세요.
+
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 비상업적 용도로는 무료입니다. 상업적으로 쓰려면 먼저 [issue](../../issues)로 문의하세요. LG, Netflix, Amazon, Google, webosbrew 프로젝트와 관련 없는 독립 프로젝트입니다. 사용에 따른 책임은 사용자에게 있습니다.

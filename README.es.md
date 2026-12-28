@@ -140,6 +140,8 @@ Esta herramienta es para televisores con poca memoria: va cerrando las aplicacio
 
 Abre un [issue](../../issues) con el modelo del televisor, la versión de webOS y del firmware, lo que funcionó y lo que no. El texto de **Simulate.bat** ayuda. Quita las aplicaciones que prefieras no mostrar y no publiques contraseñas ni claves SSH.
 
+¿Tienes una pregunta o una idea? Escríbela en [Discussions](../../discussions).
+
 ## Licencia
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratis para uso no comercial. Para uso comercial, pregunta antes en un [issue](../../issues). Proyecto independiente, sin relación con LG, Netflix, Amazon, Google ni el proyecto webosbrew. Úsalo bajo tu responsabilidad.

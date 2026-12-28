@@ -140,6 +140,8 @@ Unealta de față e pentru televizoare cu puțină memorie: închide mereu aplic
 
 Deschide un [issue](../../issues) cu modelul televizorului, versiunea webOS și firmware-ul, ce a mers și ce nu. Ajută și textul din **Simulate.bat**. Scoate aplicațiile pe care nu vrei să le arăți și nu publica parole sau chei SSH.
 
+Ai o întrebare sau o idee? Scrie în [Discussions](../../discussions).
+
 ## Licență
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit pentru uz necomercial. Pentru uz comercial, întreabă întâi printr-un [issue](../../issues). Proiect independent, fără legătură cu LG, Netflix, Amazon, Google sau proiectul webosbrew. Îl folosești pe propria răspundere.
