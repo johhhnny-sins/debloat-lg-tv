@@ -136,7 +136,7 @@ Cet outil s'adresse aux téléviseurs qui ont peu de mémoire : il referme au fu
 
 **Une application se lance encore toute seule.** LG réinitialise le préchargement au démarrage du téléviseur. Le script le désactive de nouveau en 3 minutes environ, puis vérifie toutes les 5 minutes. Si CleanYourTV gère cette application, modifiez-la là-bas.
 
-**Et après une mise à jour du firmware ?** Une mise à jour peut supprimer le root, et le script avec lui. Homebrew Channel propose une option qui bloque les mises à jour.
+**Et après une mise à jour du firmware ?** Une mise à jour peut supprimer le root, et le script avec lui. Homebrew Channel propose une option qui bloque les mises à jour. Sur notre téléviseur de test sous webOS 25, cette option ne couvrait pas `nsu.lge.com` ni `snu-dev.lge.com`, et en décembre 2026 le téléviseur a tout de même proposé webOS 26, sans l'installer. Laissez les mises à jour automatiques désactivées et n'acceptez pas l'offre. Nous avons aussi bloqué ces deux adresses dans `/etc/hosts`. Homebrew Channel recrée ce fichier à chaque démarrage : il faut donc rajouter les lignes à chaque fois. Nous n'avons pas confirmé que cela suffit à empêcher le téléchargement.
 
 ## D’autres outils gratuits
 

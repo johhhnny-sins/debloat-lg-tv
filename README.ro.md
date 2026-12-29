@@ -136,7 +136,7 @@ Unealta de față e pentru televizoare cu puțină memorie: închide mereu aplic
 
 **O aplicație tot pornește singură.** LG resetează preîncărcarea la pornirea televizorului. Scriptul o oprește din nou în circa 3 minute, apoi verifică la fiecare 5 minute. Dacă aplicația e controlată de CleanYourTV, schimb-o acolo.
 
-**Rezistă la o actualizare de firmware?** O actualizare poate elimina rootul și, odată cu el, scriptul. Homebrew Channel are o opțiune care blochează actualizările.
+**Rezistă la o actualizare de firmware?** O actualizare poate elimina rootul și, odată cu el, scriptul. Homebrew Channel are o opțiune care blochează actualizările. Pe televizorul nostru de test, cu webOS 25, opțiunea nu acoperea `nsu.lge.com` și `snu-dev.lge.com`, iar în decembrie 2026 televizorul a propus totuși webOS 26, fără să îl instaleze. Ține actualizările automate oprite și nu accepta oferta. Noi am blocat și cele două adrese în `/etc/hosts`. Homebrew Channel reface fișierul la fiecare pornire, deci rândurile trebuie adăugate din nou de fiecare dată. Nu am confirmat că asta oprește singură descărcarea.
 
 ## Alte unelte gratuite
 

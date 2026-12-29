@@ -136,7 +136,7 @@ This one is for TVs with little memory: it keeps closing the apps you leave open
 
 **An app still starts by itself.** LG resets preloading when the TV starts. The script turns it off again within about 3 minutes, then checks every 5 minutes. If CleanYourTV manages that app, change it there.
 
-**Does it survive a firmware update?** An update can remove root, and the script with it. Homebrew Channel has an option that blocks updates.
+**Does it survive a firmware update?** An update can remove root, and the script with it. Homebrew Channel has an option that blocks updates. On our webOS 25 test TV that option did not cover `nsu.lge.com` and `snu-dev.lge.com`, and in December 2026 the TV still offered webOS 26, without installing it. Keep automatic updates off and do not accept the offer. We also blocked both addresses in `/etc/hosts`. Homebrew Channel rebuilds that file at every start, so the lines must be added again each time. We have not confirmed that this alone stops the download.
 
 ## More free tools
 

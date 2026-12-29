@@ -136,7 +136,7 @@ Esta herramienta es para televisores con poca memoria: va cerrando las aplicacio
 
 **Una aplicación sigue iniciándose sola.** LG restablece la precarga al arrancar el televisor. El script vuelve a desactivarla en unos 3 minutos y después lo comprueba cada 5. Si CleanYourTV gestiona esa aplicación, cámbiala allí.
 
-**¿Resiste una actualización de firmware?** Una actualización puede eliminar el root y, con él, el script. Homebrew Channel tiene una opción que bloquea las actualizaciones.
+**¿Resiste una actualización de firmware?** Una actualización puede eliminar el root y, con él, el script. Homebrew Channel tiene una opción que bloquea las actualizaciones. En nuestro televisor de prueba con webOS 25, esa opción no cubría `nsu.lge.com` ni `snu-dev.lge.com`, y en diciembre de 2026 el televisor siguió ofreciendo webOS 26, sin instalarlo. Mantén desactivadas las actualizaciones automáticas y no aceptes la oferta. También bloqueamos ambas direcciones en `/etc/hosts`. Homebrew Channel regenera ese archivo en cada arranque, así que hay que volver a añadir las líneas cada vez. No hemos confirmado que esto baste para impedir la descarga.
 
 ## Más herramientas gratuitas
 
