@@ -36,3 +36,5 @@ Undo: `powershell -NoProfile -ExecutionPolicy Bypass -File debloat-tv.ps1 -Tv <i
 - `debloat-tv.ps1` fills in its first four settings. Every value it changes must be stored there first, so that `undo` can restore it.
 - Call `luna-send` with `</dev/null`. Without it, it can exit silently over SSH.
 - Test with `sh test/test.sh`, then with `-Simulate` on a TV.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.

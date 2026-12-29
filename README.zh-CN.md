@@ -17,6 +17,8 @@ Debloat LG TV 在 Windows 电脑上运行，为**已 root** 的 LG webOS 电视�
 > [!NOTE]
 > **早期版本（0.1），只在一台电视上测试过。** 请先运行模拟，并检查应用列表。
 
+![演示: Debloat LG TV](images/demo.gif)
+
 ## 测试情况
 
 | 环境 | 结果 |
@@ -135,6 +137,17 @@ cd debloat-lg-tv
 **某个应用还是会自己启动。** 电视开机时，LG 会重置预加载。脚本会在大约 3 分钟内再次将其关闭，之后每 5 分钟检查一次。如果该应用由 CleanYourTV 管理，请在那里更改。
 
 **固件更新后还有效吗？** 更新可能会清除 root，脚本也会随之消失。Homebrew Channel 提供了阻止更新的选项。
+
+## 更多免费工具
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.zh-CN.md): 将 SD 卡复制到两个硬盘并校验每个文件
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.zh-CN.md): 在 Lightroom Classic 中批量调整曝光和白平衡，从你自己的修图中学习
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.zh-CN.md): 找出从未导出的 RAW 照片并移到单独的文件夹
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.zh-CN.md): 将已交付的 JPG 照片缩小到约三分之一，可撤销
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.zh-CN.md): 通过 USB 将安卓手机照片复制到电脑并校验
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.zh-CN.md): 通过 ADB 停用安卓预装软件，无需 root，可恢复
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.zh-CN.md): 在电脑上把外语广播转成文字，并为 Claude 提供 MCP 服务器
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.zh-CN.md): 用 Git 保存 WordPress 页面和文章的历史记录
 
 ## 参与贡献
 

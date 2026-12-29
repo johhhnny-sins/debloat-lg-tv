@@ -17,6 +17,8 @@ Debloat LG TV, Windows PC से **रूट किए हुए** LG webOS ट�
 > [!NOTE]
 > **शुरुआती वर्शन (0.1), सिर्फ़ एक टीवी पर जाँचा गया।** पहले सिमुलेशन चलाएँ और ऐप की सूचियाँ देख लें।
 
+![डेमो: Debloat LG TV](images/demo.gif)
+
 ## क्या-क्या जाँचा गया है
 
 | सेटअप | स्थिति |
@@ -135,6 +137,17 @@ cd debloat-lg-tv
 **कोई ऐप अब भी अपने-आप चल जाता है।** टीवी चालू होने पर LG प्रीलोड की सेटिंग रीसेट कर देता है। स्क्रिप्ट लगभग 3 मिनट के अंदर उसे फिर बंद करती है और उसके बाद हर 5 मिनट में जाँचती है। अगर वह ऐप CleanYourTV के नियंत्रण में है, तो उसे वहीं बदलें।
 
 **क्या फ़र्मवेयर अपडेट के बाद भी यह रहता है?** अपडेट से रूट हट सकता है और उसके साथ स्क्रिप्ट भी। Homebrew Channel में अपडेट रोकने का विकल्प है।
+
+## और मुफ़्त टूल
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.hi.md): SD कार्ड को दो ड्राइव पर कॉपी करता है और हर फ़ाइल जाँचता है
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.hi.md): Lightroom Classic में एक साथ कई फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस, आपकी अपनी एडिटिंग से सीखकर
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.hi.md): वे RAW फ़ोटो ढूँढता है जिन्हें आपने कभी एक्सपोर्ट नहीं किया और उन्हें अलग रखता है
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.hi.md): डिलीवर की गई JPG फ़ोटो को लगभग एक तिहाई आकार का बनाता है, वापस लाने की सुविधा के साथ
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.hi.md): Android फ़ोन की फ़ोटो USB से PC पर कॉपी करता है और जाँचता है
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.hi.md): ADB से Android के बेकार ऐप बंद करता है, बिना रूट, वापस चालू किए जा सकते हैं
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.hi.md): विदेशी रेडियो को आपके PC पर टेक्स्ट में बदलता है, Claude के लिए MCP सर्वर के साथ
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.hi.md): WordPress के पेज और पोस्ट का इतिहास Git में रखता है
 
 ## योगदान दें
 

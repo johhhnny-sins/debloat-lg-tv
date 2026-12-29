@@ -17,6 +17,8 @@ Debloat LG TV eliberează memoria unui televizor LG webOS **cu root**, de pe un 
 > [!NOTE]
 > **Versiune timpurie (0.1), testată pe un singur televizor.** Rulează întâi simularea și verifică listele de aplicații.
 
+![Demo: Debloat LG TV](images/demo.gif)
+
 ## Ce s-a testat
 
 | Configurație | Stare |
@@ -135,6 +137,17 @@ Unealta de față e pentru televizoare cu puțină memorie: închide mereu aplic
 **O aplicație tot pornește singură.** LG resetează preîncărcarea la pornirea televizorului. Scriptul o oprește din nou în circa 3 minute, apoi verifică la fiecare 5 minute. Dacă aplicația e controlată de CleanYourTV, schimb-o acolo.
 
 **Rezistă la o actualizare de firmware?** O actualizare poate elimina rootul și, odată cu el, scriptul. Homebrew Channel are o opțiune care blochează actualizările.
+
+## Alte unelte gratuite
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ro.md): Copiază cardurile SD pe două discuri și verifică fiecare fișier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ro.md): Expunere și temperatură de culoare în serie în Lightroom Classic, învățate din editările tale
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ro.md): Găsește pozele RAW pe care nu le-ai exportat și le mută separat
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ro.md): Face pozele JPG livrate de vreo trei ori mai mici, cu anulare
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ro.md): Copiază pozele de pe un telefon Android pe PC prin USB, cu verificare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuții
 

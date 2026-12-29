@@ -17,6 +17,8 @@ Debloat LG TV libère de la mémoire sur un téléviseur LG webOS **rooté**, de
 > [!NOTE]
 > **Première version (0.1), testée sur un seul téléviseur.** Lancez d'abord la simulation et vérifiez les listes d'applications.
 
+![Démonstration: Debloat LG TV](images/demo.gif)
+
 ## Ce qui a été testé
 
 | Configuration | Résultat |
@@ -135,6 +137,17 @@ Cet outil s'adresse aux téléviseurs qui ont peu de mémoire : il referme au fu
 **Une application se lance encore toute seule.** LG réinitialise le préchargement au démarrage du téléviseur. Le script le désactive de nouveau en 3 minutes environ, puis vérifie toutes les 5 minutes. Si CleanYourTV gère cette application, modifiez-la là-bas.
 
 **Et après une mise à jour du firmware ?** Une mise à jour peut supprimer le root, et le script avec lui. Homebrew Channel propose une option qui bloque les mises à jour.
+
+## D’autres outils gratuits
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.fr.md): Copie les cartes SD sur deux disques et vérifie chaque fichier
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.fr.md): Exposition et balance des blancs par lot dans Lightroom Classic, apprises de vos propres retouches
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.fr.md): Trouve les photos RAW jamais exportées et les met de côté
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.fr.md): Réduit les photos JPG livrées à environ un tiers, avec annulation
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.fr.md): Copie les photos d’un téléphone Android vers un PC en USB, avec vérification
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.fr.md): Désactive les applications inutiles d’Android via ADB, sans root, réversible
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.fr.md): Transforme la radio étrangère en texte sur votre PC, avec un serveur MCP pour Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.fr.md): Garde dans Git l’historique de vos pages et articles WordPress
 
 ## Contribuer
 

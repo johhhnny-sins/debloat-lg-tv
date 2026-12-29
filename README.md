@@ -17,6 +17,8 @@ Debloat LG TV frees memory on a **rooted** LG webOS TV, from a Windows PC. It cl
 > [!NOTE]
 > **Early version (0.1), tested on one TV.** Run the simulation first and check the app lists.
 
+![Demo: Debloat LG TV](images/demo.gif)
+
 ## What has been tested
 
 | Setup | Status |
@@ -135,6 +137,17 @@ This one is for TVs with little memory: it keeps closing the apps you leave open
 **An app still starts by itself.** LG resets preloading when the TV starts. The script turns it off again within about 3 minutes, then checks every 5 minutes. If CleanYourTV manages that app, change it there.
 
 **Does it survive a firmware update?** An update can remove root, and the script with it. Homebrew Channel has an option that blocks updates.
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure): Batch exposure and white balance in Lightroom Classic, learned from your own edits
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

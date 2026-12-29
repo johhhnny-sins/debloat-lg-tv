@@ -17,6 +17,8 @@ Debloat LG TV는 **루팅된** LG webOS TV의 메모리를 Windows PC에서 확�
 > [!NOTE]
 > **초기 버전(0.1)이며 TV 한 대에서만 테스트했습니다.** 먼저 시뮬레이션을 실행하고 앱 목록을 확인하세요.
 
+![데모: Debloat LG TV](images/demo.gif)
+
 ## 테스트 현황
 
 | 환경 | 결과 |
@@ -135,6 +137,17 @@ cd debloat-lg-tv
 **앱이 여전히 저절로 실행됩니다.** TV를 켜면 LG가 사전 로드 설정을 초기화합니다. 스크립트가 약 3분 안에 다시 끄고 그 뒤로는 5분마다 확인합니다. CleanYourTV가 관리하는 앱이라면 그쪽에서 변경하세요.
 
 **펌웨어를 업데이트해도 유지되나요?** 업데이트하면 루팅이 풀리면서 스크립트도 사라질 수 있습니다. Homebrew Channel에는 업데이트를 막는 옵션이 있습니다.
+
+## 다른 무료 도구
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ko.md): SD 카드를 두 드라이브에 복사하고 모든 파일을 검증
+- [Wedding Auto Exposure](https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure/blob/main/README.ko.md): Lightroom Classic에서 노출과 화이트 밸런스를 일괄 보정, 내 편집에서 학습
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ko.md): 내보내지 않은 RAW 사진을 찾아 따로 옮기기
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ko.md): 납품한 JPG 사진을 약 3분의 1 크기로 축소, 되돌리기 가능
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ko.md): Android 휴대폰 사진을 USB로 PC에 복사하고 검증
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ko.md): ADB로 Android 불필요한 앱 비활성화, 루팅 불필요, 되돌리기 가능
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ko.md): 외국 라디오를 PC에서 텍스트로 변환, Claude용 MCP 서버 포함
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ko.md): WordPress 페이지와 글의 변경 기록을 Git에 저장
 
 ## 기여하기
 
