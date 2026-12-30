@@ -112,6 +112,17 @@ cd debloat-lg-tv
 
 > AGENTS.md를 읽어 줘. 루팅된 내 LG TV 주소는 192.168.1.50이야. 시뮬레이션을 실행하고 각 앱이 하는 일을 설명해 줘. 무엇이든 바꾸기 전에는 먼저 나에게 물어봐.
 
+## 다른 도구와 비교
+
+| 도구 | 크기 | 주요 기능 |
+|---|---|---|
+| **Debloat LG TV** | **0.6 MB** | 백그라운드 앱을 닫아 메모리 확보 |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1.1 MB | 개인정보 설정 |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6.8 MB | 광고와 홍보 숨기기 |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7.4 MB | 새 홈 화면, 광고 끄기 |
+
+2026년 12월 30일에 확인했습니다. 한 테스트에서 사용 가능한 메모리가 229 MB에서 249 MB로 늘었습니다. 광고와 개인정보 쪽은 다른 도구가 더 많은 기능을 제공합니다.
+
 ## 다른 도구
 
 | 도구 | 이런 경우에 더 좋습니다 |

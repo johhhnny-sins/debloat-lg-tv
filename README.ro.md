@@ -112,6 +112,17 @@ Pornește unealta în acel folder, apoi lipește:
 
 > Citește AGENTS.md. Televizorul meu LG cu root e la 192.168.1.50. Rulează simularea, explică-mi ce face fiecare aplicație și întreabă-mă înainte să schimbi ceva.
 
+## Față de alte programe
+
+| Unealtă | Mărime | Rolul principal |
+|---|---|---|
+| **Debloat LG TV** | **0,6 MB** | Închide aplicațiile din fundal ca să elibereze memorie |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1,1 MB | Setări de confidențialitate |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6,8 MB | Ascunde reclamele și promoțiile |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7,4 MB | Ecran principal nou, fără reclame |
+
+Verificat pe 30 decembrie 2026. Într-un test, memoria disponibilă a crescut de la 229 la 249 MB. Celelalte fac mai mult pentru reclame și confidențialitate.
+
 ## Alternative
 
 | Unealtă | E mai bună dacă vrei |

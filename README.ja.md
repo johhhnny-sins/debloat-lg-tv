@@ -112,6 +112,17 @@ cd debloat-lg-tv
 
 > AGENTS.md を読んでください。root 化済みの LG テレビのアドレスは 192.168.1.50 です。シミュレーションを実行して各アプリの役割を説明し、何かを変更する前に必ず確認してください。
 
+## ほかのツールとの比較
+
+| ツール | サイズ | 主な役割 |
+|---|---|---|
+| **Debloat LG TV** | **0.6 MB** | バックグラウンドのアプリを閉じてメモリを空ける |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1.1 MB | プライバシー設定 |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6.8 MB | 広告と宣伝を隠す |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7.4 MB | 新しいホーム画面、広告なし |
+
+2026 年 12 月 30 日に確認。あるテストでは、空きメモリが 229 MB から 249 MB に増えました。広告やプライバシーの対策は、ほかのツールのほうが充実しています。
+
 ## ほかの選択肢
 
 | ツール | こんな場合におすすめ |

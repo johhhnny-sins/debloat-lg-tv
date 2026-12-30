@@ -112,6 +112,17 @@ cd debloat-lg-tv
 
 > 请阅读 AGENTS.md。我的 LG 电视已 root，地址是 192.168.1.50。先运行模拟，说明每个应用的用途，在做任何更改之前先问我。
 
+## 与其他工具对比
+
+| 工具 | 大小 | 主要用途 |
+|---|---|---|
+| **Debloat LG TV** | **0.6 MB** | 关闭后台应用以释放内存 |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1.1 MB | 隐私设置 |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6.8 MB | 隐藏广告和推广 |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7.4 MB | 全新主屏幕，关闭广告 |
+
+核对日期：2026 年 12 月 30 日。在一次测试中，可用内存从 229 MB 增加到 249 MB。其他工具在广告和隐私方面功能更多。
+
 ## 其他选择
 
 | 工具 | 更适合以下需求 |

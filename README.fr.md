@@ -112,6 +112,17 @@ Lancez votre outil dans ce dossier, puis collez :
 
 > Lis AGENTS.md. Mon téléviseur LG rooté est à l'adresse 192.168.1.50. Lance la simulation, explique-moi à quoi sert chaque application et demande-moi avant de changer quoi que ce soit.
 
+## Comparaison avec d’autres outils
+
+| Outil | Taille | Rôle principal |
+|---|---|---|
+| **Debloat LG TV** | **0,6 MB** | Ferme les applis en arrière-plan pour libérer la mémoire |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1,1 MB | Réglages de confidentialité |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6,8 MB | Masque publicités et promotions |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7,4 MB | Nouvel écran d’accueil, sans publicité |
+
+Vérifié le 30 décembre 2026. Lors d’un test, la mémoire disponible est passée de 229 à 249 MB. Les autres outils en font plus contre la publicité et pour la confidentialité.
+
 ## Alternatives
 
 | Outil | Préférable si vous voulez |

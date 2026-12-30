@@ -112,6 +112,17 @@ Start your tool in that folder, then paste:
 
 > Read AGENTS.md. My rooted LG TV is at 192.168.1.50. Run the simulation, explain what each app does, and ask me before you change anything.
 
+## How it compares
+
+| Tool | Size | Main job |
+|---|---|---|
+| **Debloat LG TV** | **0.6 MB** | Closes background apps to free memory |
+| [own-your-glass 0.8.14](https://github.com/JulioFerrero/own-your-glass) | 1.1 MB | Privacy settings |
+| [lg-debloat 0.3](https://github.com/ChrisTitusTech/lg-debloat) | 6.8 MB | Hides ads and promotions |
+| [CleanYourTV 1.6.41](https://github.com/lasharor/cleanyourtv-WebOS) | 7.4 MB | New Home screen, ads off |
+
+Checked on 30 December 2026. In one test, available memory went from 229 to 249 MB. The other tools do more for ads and privacy.
+
 ## Alternatives
 
 | Tool | Better if you want |
