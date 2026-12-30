@@ -14,6 +14,12 @@ Debloat LG TV, Windows PC से **रूट किए हुए** LG webOS ट�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="टिप देकर सहयोग करें" height="46"></a>
 </p>
 
+**यही क्यों**
+
+- **अपने-आप काम करता है**: बैकग्राउंड में छूटे ऐप रोज़ बंद करता है
+- **पहले सिमुलेशन**: **Simulate.bat** दिखाता है कि क्या बदलेगा, पर कुछ बदलता नहीं
+- **Windows पर कुछ इंस्टॉल नहीं**: पहले से मौजूद PowerShell और SSH इस्तेमाल करता है
+
 > [!NOTE]
 > **शुरुआती वर्शन (0.1), सिर्फ़ एक टीवी पर जाँचा गया।** पहले सिमुलेशन चलाएँ और ऐप की सूचियाँ देख लें।
 

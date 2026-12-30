@@ -14,6 +14,12 @@ Debloat LG TV eliberează memoria unui televizor LG webOS **cu root**, de pe un 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Lucrează singur**: închide zi de zi aplicațiile lăsate în fundal
+- **Întâi simulare**: **Simulate.bat** arată ce s-ar schimba, fără să schimbe nimic
+- **Nimic de instalat pe Windows**: folosește PowerShell și SSH, care există deja
+
 > [!NOTE]
 > **Versiune timpurie (0.1), testată pe un singur televizor.** Rulează întâi simularea și verifică listele de aplicații.
 

@@ -14,6 +14,12 @@ Debloat LG TV は、**root 化済み**の LG webOS テレビのメモリを Wind
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
+**選ぶ理由**
+
+- **自動で動く**：バックグラウンドに残ったアプリを毎日閉じます
+- **まずシミュレーション**：**Simulate.bat** は変更内容を表示するだけで、何も変えません
+- **Windows へのインストールは不要**：標準の PowerShell と SSH を使います
+
 > [!NOTE]
 > **初期バージョン（0.1）です。テストしたテレビは 1 台だけです。** 先にシミュレーションを実行し、アプリの一覧を確認してください。
 

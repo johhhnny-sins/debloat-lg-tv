@@ -14,6 +14,12 @@ Debloat LG TV 在 Windows 电脑上运行，为**已 root** 的 LG webOS 电视�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **自动运行**：每天自动关闭留在后台的应用
+- **可先模拟**：**Simulate.bat** 会显示将要更改的内容，但不做任何更改
+- **Windows 上无需安装**：使用系统自带的 PowerShell 和 SSH
+
 > [!NOTE]
 > **早期版本（0.1），只在一台电视上测试过。** 请先运行模拟，并检查应用列表。
 

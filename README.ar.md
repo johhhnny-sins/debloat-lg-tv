@@ -14,6 +14,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
+**لماذا هذه الأداة**
+
+- **تعمل وحدها**: تغلق يوميًا أي تطبيق يبقى في الخلفية
+- **المحاكاة أولًا**: يعرض **Simulate.bat** ما سيتغير دون أن يغيّر شيئًا
+- **لا شيء يُثبَّت على Windows**: تستخدم PowerShell وSSH الموجودين مسبقًا
+
 > [!NOTE]
 > **إصدار مبكر (0.1) جُرّب على تلفاز واحد فقط.** شغّل المحاكاة أولًا وراجع قوائم التطبيقات.
 

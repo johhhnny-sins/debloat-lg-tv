@@ -14,6 +14,12 @@ Debloat LG TV libera memoria en un televisor LG webOS **con root**, desde un PC 
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Funciona sola**: cierra cada día las aplicaciones que quedan en segundo plano
+- **Primero, simulación**: **Simulate.bat** muestra qué cambiaría sin cambiar nada
+- **Nada que instalar en Windows**: usa PowerShell y SSH, que ya están ahí
+
 > [!NOTE]
 > **Versión inicial (0.1), probada en un solo televisor.** Ejecuta primero la simulación y revisa las listas de aplicaciones.
 

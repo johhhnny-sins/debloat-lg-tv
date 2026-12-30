@@ -14,6 +14,12 @@ Debloat LG TV는 **루팅된** LG webOS TV의 메모리를 Windows PC에서 확�
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **알아서 동작**: 백그라운드에 남은 앱을 매일 닫습니다
+- **먼저 시뮬레이션**: **Simulate.bat** 파일은 바뀔 내용만 보여 주고 아무것도 바꾸지 않습니다
+- **Windows에 설치할 것이 없음**: 이미 있는 PowerShell과 SSH를 씁니다
+
 > [!NOTE]
 > **초기 버전(0.1)이며 TV 한 대에서만 테스트했습니다.** 먼저 시뮬레이션을 실행하고 앱 목록을 확인하세요.
 

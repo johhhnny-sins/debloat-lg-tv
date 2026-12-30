@@ -14,6 +14,12 @@ Debloat LG TV libère de la mémoire sur un téléviseur LG webOS **rooté**, de
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Laisser un pourboire" height="46"></a>
 </p>
 
+**Pourquoi celui-ci**
+
+- **Fonctionne tout seul** : il ferme jour après jour les applis laissées en arrière-plan
+- **Simulation d’abord** : **Simulate.bat** montre ce qui changerait sans rien modifier
+- **Rien à installer sous Windows** : il utilise PowerShell et SSH, déjà présents
+
 > [!NOTE]
 > **Première version (0.1), testée sur un seul téléviseur.** Lancez d'abord la simulation et vérifiez les listes d'applications.
 

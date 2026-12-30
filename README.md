@@ -14,6 +14,12 @@ Debloat LG TV frees memory on a **rooted** LG webOS TV, from a Windows PC. It cl
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Works by itself**: it closes any app left in the background, day after day
+- **Simulation first**: **Simulate.bat** shows what would change and changes nothing
+- **Nothing to install on Windows**: it uses the PowerShell and SSH already there
+
 > [!NOTE]
 > **Early version (0.1), tested on one TV.** Run the simulation first and check the app lists.
 
